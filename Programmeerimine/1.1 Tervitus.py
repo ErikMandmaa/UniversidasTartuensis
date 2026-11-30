@@ -1,0 +1,1 @@
+print("Tere, maailm!") # print hello world
